@@ -1,0 +1,20 @@
+{
+  "music-discovery-app": {
+    "title": "StreamFlow Music Discovery",
+    "description": "A revolutionary music streaming platform that uses AI to understand your taste and discover new artists.",
+    "image": "/music-streaming-app.png",
+    "technologies": ["React", "Node.js", "PostgreSQL", "Machine Learning"],
+    "liveUrl": "https://streamflow-demo.com",
+    "githubUrl": "https://github.com/alexchen/streamflow",
+    "content": "<h2>The Challenge</h2><p>Music discovery has become increasingly difficult as streaming platforms grow larger. Users often find themselves stuck in algorithmic bubbles, missing out on new artists and genres that could expand their musical horizons.</p><h2>The Solution</h2><p>StreamFlow combines collaborative filtering with advanced audio analysis to create personalized discovery experiences. The platform analyzes listening patterns, mood contexts, and musical characteristics to suggest tracks that push boundaries while respecting user preferences.</p><h2>Key Features</h2><ul>  <li>AI-powered music recommendation engine</li>  <li>Real-time collaborative playlists</li>  <li>Mood-based discovery modes</li>  <li>Social listening experiences</li>  <li>Artist discovery tools</li></ul>"
+  },
+  "seamless-checkout": {
+    "title": "OneClick Checkout System",
+    "description": "A frictionless e-commerce checkout experience that reduces cart abandonment by 40%.",
+    "image": "/e-commerce-checkout-interface.jpg",
+    "technologies": ["Next.js", "Stripe", "TypeScript", "Tailwind CSS"],
+    "liveUrl": "https://oneclick-demo.com",
+    "githubUrl": "https://github.com/alexchen/oneclick",
+    "content": "<h2>The Problem</h2><p>E-commerce sites lose an average of 70% of customers during checkout due to complex forms, unexpected costs, and security concerns.</p><h2>The Approach</h2><p>OneClick reimagines the checkout process with progressive disclosure, smart defaults, and transparent pricing. The system adapts to user behavior and preferences to minimize friction at every step.</p><h2>Results</h2><ul>  <li>40% reduction in cart abandonment</li>  <li>25% increase in conversion rates</li>  <li>60% faster checkout completion</li>  <li>95% customer satisfaction score</li></ul>"
+  }
+}
